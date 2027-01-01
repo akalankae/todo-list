@@ -1,0 +1,19 @@
+# Strikethrough text
+
+In ANSI-compliant terminals ESCAPE followed by [ starts a special command.
+When terminal sees these 2 chars one after the other, it reads subsequent
+chars until it sees 'm' which ends the command.
+What goes between those control the formatting of displayed text, rather
+than printed on to the terminal.
+
+ESCAPE (ASCII value 27: 0x1B) = '\1xb'
+
+'\x1b[...m' : special sequence ... determines formatting
+
+┍━━━━━━━━━━━┰━━━━━━━━━━━━━━━━━━━━━━━━━━━┑
+┃   ...     ┃ meaning                   ┃
+┠―――――――――――╂―――――――――――――――――――――――――――┨
+┃   9       ┃ start of strikethrough    ┃
+┃   0       ┃ end of formatting         ┃
+┕━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━━━━━┙
+
