@@ -1,3 +1,6 @@
+# Name of application: todo
+# Application is built in project root dir
+
 .PHONY: build clean run
 
 build:
